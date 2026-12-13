@@ -119,7 +119,9 @@ What it took from them:
 - On the **MAP**, press **DRAW LINE**.
 - Click inside a **kill box, FAOR, SAM zone or tanker track** to use its outline, or click up to **6 points** to draw your own line.
 - It goes into one of the **four DTC LINES** of the campaign.
-- In BMS, open the **DTC** and press **LOAD** before you FLY. The LINES show on the **2D map**.
+- Strategos writes it into the DTC file of the round in **NEXT IN BMS**. Load that round in BMS and the LINES come with it, on the **map** and on the **HSD**.
+- Round already loaded? Open the **DTC** and press **LOAD** (not SAVE).
+- At every new round Strategos **moves its LINES** into the new round's file.
 - Your pilots can do the same in their own BMS, so the **whole flight shares the same LINES**.
 - **Your own LINES are never touched.** Strategos writes only into free LINES, and takes its own out when it stops.
 
@@ -140,15 +142,15 @@ What it took from them:
 - **Windows 10 or 11**, 64-bit.
 - **Falcon BMS 4.38.** If you have several installs, Strategos finds them and you choose one.
 - **A web browser.** Strategos opens in its own window in your default browser:
-  - Chrome, Edge, Brave, Vivaldi and Opera give a clean app window;
-  - other browsers (Firefox) open a normal tab.
+  - Chrome, Edge, Brave and Vivaldi give a clean app window;
+  - other browsers (Firefox, Opera) open a normal tab.
 - No installation, no admin rights, no internet needed to play.
 
 ---
 
 ## Quick start
 
-1. Download **`Strategos_v1.0.5.exe`** from the [Releases](../../releases) page.
+1. Download the newest **Strategos .exe** from the [Releases](../../releases) page.
 2. Put it in a **folder of its own** and run it. It keeps a small `Strategos_data` folder next to the exe.
 3. Choose the **theater** (the one active in BMS), the **campaign**, **your side** and **your squadron(s)**. Choose ACO/SPINS and the weapon supply level.
 4. Press **START**. Strategos studies the campaign and writes its first round file.
@@ -179,7 +181,7 @@ Strategos is a new program without a paid code-signing certificate. Windows may 
 - The originals **go back** when you close Strategos with its **X** or press **CHANGE CAMPAIGN**.
 - **After a crash or power loss**, the next start puts everything back, or continues the campaign.
 - **To undo by hand:** delete the changed file and rename its `Strategos_…_ORIGINAL` copy back.
-- **DTC LINES** go only into the campaign's own DTC file (`Data\Campaign\<scenario>.ini`), **never** into your callsign file in `User\Config`.
+- **DTC LINES** go only into the DTC file of the round in NEXT IN BMS (`<round>.ini` in the theater's campaign folder, the file BMS reads for that round), **never** into your callsign file in `User\Config`.
 - BMS reads `Falcon4.aii` only when it starts. **When Strategos asks, exit and restart BMS.**
 - Your **own saves and the theater's original campaigns are never changed.**
 
@@ -216,7 +218,7 @@ Strategos is **work in progress**, and it can only do what the **BMS executable*
 - **AI flights are not bound** by the procedural airspace measures of the ACO (corridors, coordinating altitudes).
 - BMS has **no submarines** and **no troop transport by ship**. The naval war is air-naval.
 - **Most tested on KTO and Balkans.** HTO, Israel and other theaters should work. Reports from them are very welcome.
-- **DTC LINES** are confirmed on the **2D map** after DTC → LOAD. The HSD is not confirmed yet.
+- **DTC LINES for pilots** in multiplayer (Join as pilot) are not tested yet. Reports are welcome.
 - Combat results in 2D are the engine's own. Strategos watches losses and adapts to them, but does not decide them.
 
 Expect new versions. Strategos tells you when one is out, inside the program.
