@@ -130,6 +130,7 @@ What it took from them:
 ## 👥 Multiplayer
 
 - Add the **host's and every player's squadron**. Strategos **never changes their flights**.
+- **CHANGE SQUADRONS** adds or removes player squadrons, and changes Human Controlled, at any time during the campaign.
 - **Human Controlled** per squadron: the Campaign Engine plans no flights for it, and your pilots build their own missions from the ATO.
 - **Share the ATO:** your pilots enter a **code** in their own Strategos and see the **same ATO, JIPTL and SITREP**.
 - **Force on Force** (humans on both sides) is supported. Each side sees **only its own** products.
@@ -218,6 +219,7 @@ Strategos is **work in progress**, and it can only do what the **BMS executable*
 - **AI flights are not bound** by the procedural airspace measures of the ACO (corridors, coordinating altitudes).
 - BMS has **no submarines** and **no troop transport by ship**. The naval war is air-naval.
 - **Most tested on KTO and Balkans.** HTO, Israel and other theaters should work. Reports from them are very welcome.
+- **2048 x 2048 km theaters** are supported, not yet tested in BMS 4.38. Reports are welcome.
 - **DTC LINES for pilots** in multiplayer (Join as pilot) are not tested yet. Reports are welcome.
 - Combat results in 2D are the engine's own. Strategos watches losses and adapts to them, but does not decide them.
 
