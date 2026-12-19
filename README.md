@@ -190,9 +190,9 @@ Strategos is a new program without a paid code-signing certificate. Windows may 
 
 ## Disk use
 
-- Each round adds **one Strategos round file** (about **1 MB**) to the theater's campaign folder, next to your BMS saves.
+- Each round adds **one Strategos round** (about **1–1.5 MB**, with the files of your save) to the theater's campaign folder, next to your BMS saves.
 - The work folder `<theater>\Campaign\Strategos\<campaign>` grows by a few tens of KB per round.
-- These files are **your campaign**, so Strategos never deletes them. When a campaign is over, you can delete its `Strategos <campaign> - Day ….cam` files and its work folder by hand.
+- These files are **your campaign**, so Strategos never deletes them. When a campaign is over, you can delete all its `Strategos <campaign> - Day …` files (.cam and the others with the same name) and its work folder by hand.
 - The browser cache of the app window is **removed every time** Strategos closes.
 
 ---
