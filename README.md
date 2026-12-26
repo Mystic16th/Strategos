@@ -141,7 +141,7 @@ What it took from them:
 ## Requirements
 
 - **Windows 10 or 11**, 64-bit.
-- **Falcon BMS 4.38.** If you have several installs, Strategos finds them and you choose one.
+- **Falcon BMS 4.38.** If you have several installs, Strategos finds them and asks once which one you fly.
 - **A web browser.** Strategos opens in its own window in your default browser:
   - Chrome, Edge, Brave and Vivaldi give a clean app window;
   - other browsers (Firefox, Opera) open a normal tab.
